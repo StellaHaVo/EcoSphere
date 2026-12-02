@@ -178,6 +178,3 @@ The testing document records the Python and Matplotlib versions used and explain
 
 The team combined the modules by agreeing on function interfaces and history-list names, then checking that the simulation output matched the visualization inputs. The project was tested as an integrated program rather than only as separate files.
 
-## Repository Information
-
-The submitted source is organized in the `EcoSphere/` project folder and contains the six Python modules listed above. A GitHub repository URL was not included in the project materials available for this README, so no URL is stated here. If the team used a shared GitHub repository, add its actual URL to the submission and ensure the commit history reflects each member's work. If the team did not use a shared repository, the module ownership and integration process above describe how the work was divided and combined.
