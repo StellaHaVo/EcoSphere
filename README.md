@@ -172,9 +172,9 @@ The testing document records the Python and Matplotlib versions used and explain
 
 | Team Member | Role | Work Completed |
 |---|---|---|
-| Stella Vo — Member A | Simulation developer | Developed the configuration and core simulation modules: `config.py`, `ecosystem.py`, `simulation.py`, and `main.py`. Work included model parameters, population calculations, history tracking, status evaluation, and application integration. |
-| Samiyah Hogan — Member B | Input validation and testing | Developed the input functions in `user_interface.py` and focused on validation and testing, including checks for invalid entries and boundary conditions. |
-| Abram Tadros — Member C | Visualization and documentation | Developed the Matplotlib visualization in `visualization.py`, including labels, species information, and clickable line and legend interactions; contributed to the supporting project documentation. |
+| Stella Vo | Simulation developer | Developed the configuration and core simulation modules: `config.py`, `ecosystem.py`, `simulation.py`, and `main.py`. Work included model parameters, population calculations, history tracking, status evaluation, and application integration. |
+| Samiyah Hogan | Input validation and testing | Developed the input functions in `user_interface.py` and focused on validation and testing, including checks for invalid entries and boundary conditions. |
+| Abram Tadros | Visualization and documentation | Developed the Matplotlib visualization in `visualization.py`, including labels, species information, and clickable line and legend interactions; contributed to the supporting project documentation. |
 
 The team combined the modules by agreeing on function interfaces and history-list names, then checking that the simulation output matched the visualization inputs. The project was tested as an integrated program rather than only as separate files.
 
