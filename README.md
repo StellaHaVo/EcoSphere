@@ -178,3 +178,11 @@ The testing document records the Python and Matplotlib versions used and explain
 
 The team combined the modules by agreeing on function interfaces and history-list names, then checking that the simulation output matched the visualization inputs. The project was tested as an integrated program rather than only as separate files.
 
+## AI Use Statement
+
+Our team used ChatGPT and Claude as learning and planning tools during the development of EcoSphere. They helped us understand Matplotlib concepts such as graph plotting, labeling, connecting plotting functions, and implementing clickable graph elements. AI was also used to organize project tasks and deadlines, and to explore initial approaches for interactive graph features. However, the team remained responsible for selecting appropriate ideas, understanding the code, and making all final implementation decisions.
+
+AI-generated suggestions were treated as drafts that required review, testing, and adaptation before being included in the project. We verified graph functionality by reviewing code, running the program, and testing interactions and module integration rather than relying on AI explanations alone. We also corrected inaccurate descriptions, such as a claim that the graph was a real-time animation, ensuring the documentation matched the actual implementation. Overall, AI was most valuable for helping us learn new concepts, evaluate technical ideas, and improve our understanding, while the final design, testing, and submitted work remained the team’s responsibility.
+
+
+
